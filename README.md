@@ -1,2 +1,2 @@
-# TE-Scandium
+# First repository
 niubie trying to explore
